@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Data and model artifacts (keep only small, reviewed examples in Git)
+data/raw/
+data/interim/
+data/processed/
+data/private/
+models/
+checkpoints/
+outputs/
+*.safetensors
+*.bin
+*.pt
+*.pth
+
+# Experiment tracking and notebooks
+wandb/
+mlruns/
+.ipynb_checkpoints/
+
+# Secrets
+.env
+.env.*
+!.env.example

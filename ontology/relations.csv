@@ -1,0 +1,9 @@
+subject,relation,object,source
+INT_001,handled_by,DEP_001,HOSIA seed
+INT_001,triggers_action,ACT_001,HOSIA seed
+INT_002,handled_by,DEP_002,HOSIA seed
+INT_002,triggers_action,ACT_001,HOSIA seed
+INT_003,handled_by,DEP_003,HOSIA seed
+INT_003,triggers_action,ACT_002,HOSIA seed
+INT_004,handled_by,DEP_003,HOSIA seed
+INT_004,triggers_action,ACT_002,HOSIA seed

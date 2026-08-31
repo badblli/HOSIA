@@ -1,0 +1,11 @@
+concept_id,language,preferred_label,synonyms,surface_form
+INT_001,tr,ek havlu talebi,havlu ister misiniz;havlu talebi,Odaya iki havlu gönderebilir misiniz?
+INT_001,en,extra towel request,towel request,Could you send two more towels to the room?
+INT_001,de,zusätzliche Handtücher,Handtuchanfrage,Könnten Sie zwei weitere Handtücher schicken?
+INT_001,ru,запрос дополнительных полотенец,полотенца в номер,Пожалуйста пришлите два полотенца.
+INT_002,tr,klima arızası,klima çalışmıyor;oda çok sıcak,Klima çalışmıyor ve oda çok sıcak.
+INT_002,en,air conditioning issue,AC is broken;room is too hot,The AC is not working and the room is too hot.
+INT_002,de,Klimaanlagenproblem,Klima funktioniert nicht,Die Klimaanlage funktioniert nicht.
+INT_002,ru,неисправность кондиционера,кондиционер не работает,Кондиционер не работает.
+INT_003,tr,tesis açılış saati,havuz saatleri,Havuz saat kaçta açılıyor?
+INT_003,en,facility opening hours,pool hours,What time does the pool open?

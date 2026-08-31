@@ -1,0 +1,11 @@
+id,concept,type,parent,definition,requires_hotel_data,requires_guest_context,privacy_level,status,source
+INT_001,extra_towel_request,Intent,service.housekeeping,Guest requests one or more additional towels,false,false,low,draft,HOSIA seed
+INT_002,air_conditioning_issue,Intent,technical.issue,Guest reports that room air conditioning is not functioning correctly,false,false,low,draft,HOSIA seed
+INT_003,facility_opening_hours_request,Intent,information.facility,Guest asks when a hotel facility is open,true,false,low,draft,HOSIA seed
+INT_004,late_checkout_request,Intent,reservation.modification,Guest asks to leave the accommodation after the standard checkout time,true,true,medium,draft,HOSIA seed
+ACT_001,create_service_request,Action,operational_action,Creates a task for the responsible hotel department,false,false,low,draft,HOSIA seed
+ACT_002,retrieve_hotel_knowledge,Action,operational_action,Retrieves current hotel-specific information from an approved source,true,false,low,draft,HOSIA seed
+ACT_003,request_clarification,Action,operational_action,Asks for the minimum missing information required to continue,false,false,low,draft,HOSIA seed
+DEP_001,housekeeping,Department,department,Department responsible for room cleanliness linen and amenities,false,false,low,draft,HOSIA seed
+DEP_002,technical_service,Department,department,Department responsible for equipment and facility faults,false,false,low,draft,HOSIA seed
+DEP_003,front_office,Department,department,Department responsible for guest stay and reservation operations,false,false,low,draft,HOSIA seed
