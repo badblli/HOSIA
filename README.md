@@ -47,4 +47,8 @@ Early research / ontology-engineering stage. The included records are illustrati
 
 Never commit guest identifiers, booking data, room numbers, payment data, passport/identity data, or unredacted conversations. Every external source must have a documented usage right before inclusion.
 
+## License
+
+HOSIA is published under a proprietary **all-rights-reserved** license. Viewing the repository grants no right to copy, modify, train on, redistribute, or commercially use its contents; prior written permission from the copyright holder is required. See [LICENSE](LICENSE).
+
 See [the roadmap](docs/project-roadmap.md), [annotation guidelines](docs/annotation-guidelines.md), and the [Hugging Face publication plan](huggingface/README.md).

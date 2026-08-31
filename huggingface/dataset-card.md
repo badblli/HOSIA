@@ -31,3 +31,7 @@ Research on multilingual hospitality intent analysis, routing and safe retrieval
 ## Privacy and licensing
 
 Only synthetic examples or materials released with compatible, documented rights may be included. Records containing personal or sensitive data are excluded. A final release will document collection, transformations, limitations, intended uses, and known biases.
+
+## License
+
+All rights reserved. Viewing the repository grants no permission to copy, modify, redistribute, train on, or otherwise use the dataset. Prior written permission from the copyright holder is required.
