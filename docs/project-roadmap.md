@@ -7,7 +7,9 @@
 - Repo içi ontology seed'i 40 concept, 40 relation ve 80 TR/EN/DE/RU lexical mapping içeriyor; 100–150 concept hedefi tamamlanmış değil.
 - EVREN destekli sentetik çalışma taslağı 10 intent × 25 senaryo × 4 dil = 1.000 ana kayıt ve 80 ayrı hard-negative kayıt içeriyor. Dosyalar yerel `data/generated/` altında üretilir ve Git'e dahil edilmez; HF deposunda yayınlıdır.
 - Train/validation/test split'i senaryo gruplarını koruyor. Dataset insan tarafından incelenmedi ve eğitim/benchmark kullanımı için onaylanmadı.
+- Hard-negative etiketleri üç EVREN modeliyle kör ikinci görüşten geçirildi: çoğunluk 80/80, oybirliği 74/80; altı ayrışma insan incelemesi için kaydedildi. Set HF'de etiketleriyle açık olduğundan gizli benchmark holdout değildir.
 - Kalite harness'i: `pytest`, ontology CSV validator'ı ve yerel JSONL dataset validator'ı. Kurulum ve komutlar: [quality harness](quality-harness.md).
+- Hard-negative değerlendirmesi: [audit özeti](hard-negative-audit-summary.md).
 - Aşağıdaki fazlar başlangıç vizyonu ve uzun vadeli backlog'dur; yukarıdaki durum, mevcut repo ve üretim ilerlemesinin güncel kaydıdır.
 
 ---

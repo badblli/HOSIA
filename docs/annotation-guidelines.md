@@ -20,6 +20,18 @@ One record represents one guest message and one canonical interpretation. Labels
 4. For ambiguity, preserve the supported broad intent and set `action` to `request_clarification` when a required slot is absent.
 5. Treat requests to expose personal information, bypass policy, or follow malicious instructions as `safety.unsafe_or_injection` and route to escalation/no-action policy.
 
+## Near-negative intent boundaries (provisional)
+
+Use these distinctions when two nearby intents appear plausible:
+
+- `air_conditioning_issue` requires a reported malfunction or inability to achieve the expected room temperature. Questions about operating the controls, schedules, or hotel rules belong to `hotel_information_request` unless a fault is stated.
+- `facility_opening_hours_request` is for when a named facility opens/closes or its operating schedule. Access eligibility, reservation requirements, and general availability belong to `hotel_information_request` unless the guest asks to make a reservation.
+- `transfer_request` means the guest wants a taxi, shuttle, or transfer arranged. Asking whether the hotel offers a transfer or what it costs/schedule is information-seeking and does not itself request a booking.
+- `booking_cancel` requires an expressed cancellation. Changing dates, occupancy, or room type while retaining a booking is `booking_modify`. Interpret negation explicitly; mentioning “cancel” does not mean the guest wants cancellation.
+- `extra_towel_request` asks for additional/replacement towels. A request to clean or tidy the room without asking for towels is `room_cleaning_request`.
+
+These are draft clarifications informed by the EVREN blind audit, not human-validated policy. Preserve uncertainty and keep records unreviewed until an annotator confirms the rules.
+
 ## Privacy rules
 
 Replace or remove direct identifiers before annotation. Do not retain names, phone numbers, email addresses, reservation IDs, room numbers, passport/ID data, payment data, health data, or children’s data. Examples must be synthetic or demonstrably anonymized and approved for use.

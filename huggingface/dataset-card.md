@@ -22,6 +22,7 @@ This repository contains synthetic hospitality-intent data generated for HOSIA. 
 - `hosia_v0.2_hard_negatives.jsonl`: separate 80-record contrast challenge set with `split: hard_negative_eval`; excluded from the main training data.
 - `tfidf_baseline_report.md`: development-only word/character TF-IDF + LinearSVC report. Main test accuracy 0.988, macro-F1 0.987; hard-negative foil accuracy 0.613. These results describe only this synthetic pilot and are not generalizable benchmark claims.
 - EVREN models assisted with intent/entity checks and translation validation/repair. No human review has been completed.
+- In a blind second opinion, the three currently available EVREN models had 2-of-3 majority agreement with existing labels on 80/80 challenge examples; all three agreed on 74/80. This is model agreement only, not human ground truth; six examples need adjudication.
 - Every record remains `reviewed: false` and `allowed_for_training: false`.
 - A basic email and phone-pattern scan found no matches. It is not a full privacy review.
 
@@ -34,6 +35,8 @@ This repository contains synthetic hospitality-intent data generated for HOSIA. 
 The planned research concerns multilingual hospitality intent classification, entity extraction, department routing, action selection, and information dependency. This draft is for internal review and iteration only. Do not use it for training, evaluation claims, operational decisions, or downstream redistribution.
 
 Synthetic LLM output and model review can contain wrong labels, awkward or culturally mismatched language, annotation omissions, semantic duplicates, and personal or sensitive information. Basic pattern screening cannot detect every privacy risk. The baseline uses a small synthetic test split and should not be read as evidence of real-world performance. All examples, entities, translations, splits, privacy, and rights need human review before any training or benchmark use.
+
+The hard-negative file and its labels are public in this draft; it is not an undisclosed holdout and must not be used to claim benchmark performance. A future benchmark needs a separately reviewed, properly held-out challenge set.
 
 The EVREN dashboard currently does not enable text dataset upload for this account; EVREN was used for generation and validation, not as a dataset host.
 

@@ -40,7 +40,7 @@ The ontology and dataset validators use only Python's standard library. The data
 
 ## Current project status
 
-The ontology seed currently contains 40 concepts, 40 relations, and 80 multilingual lexical mappings. A synthetic draft covering 10 intents × 4 languages × 25 scenarios (1,000 records), an 80-record hard-negative set, and a development-only TF-IDF report are published at [Hugging Face](https://huggingface.co/datasets/badblli/HOSIA-Intent). They remain unreviewed and are not approved for training or benchmark claims. Generated files are excluded from this Git repository. See [dataset-generation progress](docs/dataset-generation-progress.md), [the quality harness](docs/quality-harness.md), and [the roadmap](docs/project-roadmap.md).
+The ontology seed currently contains 40 concepts, 40 relations, and 80 multilingual lexical mappings. A synthetic draft covering 10 intents × 4 languages × 25 scenarios (1,000 records), an 80-record hard-negative set, and a development-only TF-IDF report are published at [Hugging Face](https://huggingface.co/datasets/badblli/HOSIA-Intent). They remain unreviewed and are not approved for training or benchmark claims. The public hard-negative file is not an undisclosed benchmark holdout. Generated examples and model audit logs are excluded from this Git repository. See [dataset-generation progress](docs/dataset-generation-progress.md), [the hard-negative audit summary](docs/hard-negative-audit-summary.md), [the quality harness](docs/quality-harness.md), and [the roadmap](docs/project-roadmap.md).
 
 ## Contributing and data ethics
 
