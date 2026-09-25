@@ -9,3 +9,73 @@ INT_002,de,Klimaanlagenproblem,Klima funktioniert nicht,Die Klimaanlage funktion
 INT_002,ru,неисправность кондиционера,кондиционер не работает,Кондиционер не работает.
 INT_003,tr,tesis açılış saati,havuz saatleri,Havuz saat kaçta açılıyor?
 INT_003,en,facility opening hours,pool hours,What time does the pool open?
+INT_005,tr,otel bilgisi talebi,otel hizmetleri;otel politikası,Otelin sunduğu hizmetleri öğrenebilir miyim?
+INT_005,en,hotel information request,hotel services;hotel policy,Could you tell me what services the hotel offers?
+INT_005,de,Anfrage zu Hotelinformationen,Hotelservice;Hotelrichtlinie,Welche Leistungen bietet das Hotel an?
+INT_005,ru,запрос информации об отеле,услуги отеля;правила отеля,Какие услуги предоставляет отель?
+INT_006,tr,yeni rezervasyon talebi,oda ayırtma;rezervasyon yapma,İki kişilik bir oda için rezervasyon yapmak istiyorum.
+INT_006,en,new booking request,make a reservation;book a room,I would like to book a room for two.
+INT_006,de,Anfrage für eine neue Reservierung,Zimmer buchen;Reservierung erstellen,Ich möchte ein Zimmer für zwei Personen buchen.
+INT_006,ru,запрос нового бронирования,забронировать номер;сделать бронь,Я хотел бы забронировать номер на двоих.
+INT_007,tr,rezervasyon değişikliği,tarih değiştirme;rezervasyonu güncelleme,Rezervasyon tarihlerimi değiştirmek istiyorum.
+INT_007,en,booking modification,change booking dates;update reservation,I need to change the dates on my booking.
+INT_007,de,Änderung einer Reservierung,Buchungsdaten ändern;Reservierung anpassen,Ich möchte die Daten meiner Reservierung ändern.
+INT_007,ru,изменение бронирования,изменить даты;изменить бронь,Мне нужно изменить даты бронирования.
+INT_008,tr,rezervasyon iptali,rezervasyonu iptal etme;oda iptali,Mevcut rezervasyonumu iptal etmek istiyorum.
+INT_008,en,booking cancellation,cancel a reservation;cancel a booking,I would like to cancel my existing reservation.
+INT_008,de,Stornierung einer Reservierung,Buchung stornieren;Reservierung absagen,Ich möchte meine bestehende Reservierung stornieren.
+INT_008,ru,отмена бронирования,отменить бронь;аннулировать бронь,Я хочу отменить существующее бронирование.
+INT_009,tr,transfer talebi,havaalanı transferi;servis aracı,Havaalanından otele transfer ayarlayabilir misiniz?
+INT_009,en,transfer request,airport transfer;shuttle,Could you arrange a transfer from the airport?
+INT_009,de,Transferanfrage,Flughafentransfer;Shuttle,Können Sie einen Transfer vom Flughafen organisieren?
+INT_009,ru,запрос трансфера,трансфер из аэропорта;шаттл,Можете организовать трансфер из аэропорта?
+INT_010,tr,oda temizliği talebi,temizlik;odayı temizleme,Odamın bugün temizlenmesini rica ediyorum.
+INT_010,en,room cleaning request,housekeeping;clean my room,Could housekeeping clean my room today?
+INT_010,de,Anfrage zur Zimmerreinigung,Zimmerreinigung;Housekeeping,Könnte mein Zimmer heute gereinigt werden?
+INT_010,ru,запрос уборки номера,уборка;убрать номер,"Пожалуйста, уберите мой номер сегодня."
+INT_011,tr,nevresim talebi,çarşaf değiştirme;yatak takımı,Yatak çarşaflarını değiştirebilir misiniz?
+INT_011,en,linen request,change sheets;bed linen,Could you change the bed sheets?
+INT_011,de,Anfrage nach Bettwäsche,Bettwäsche wechseln;Laken,Könnten Sie die Bettwäsche wechseln?
+INT_011,ru,запрос постельного белья,сменить простыни;постельное бельё,Не могли бы вы поменять постельное бельё?
+INT_012,tr,Wi-Fi arızası,internet çalışmıyor;bağlantı sorunu,Otelin Wi-Fi ağına bağlanamıyorum.
+INT_012,en,Wi-Fi issue,internet is down;connection problem,I cannot connect to the hotel Wi-Fi.
+INT_012,de,WLAN-Problem,Internet funktioniert nicht;Verbindungsproblem,Ich kann mich nicht mit dem Hotel-WLAN verbinden.
+INT_012,ru,проблема с Wi-Fi,интернет не работает;проблема с подключением,Не могу подключиться к Wi-Fi отеля.
+INT_013,tr,tesisat arızası,su kaçağı;lavabo tıkalı,Lavabonun altından su sızıyor.
+INT_013,en,plumbing issue,water leak;blocked sink,There is a leak under the sink.
+INT_013,de,Sanitärproblem,Wasserleck;Abfluss verstopft,Unter dem Waschbecken tritt Wasser aus.
+INT_013,ru,проблема с сантехникой,протечка;засор раковины,Под раковиной протекает вода.
+INT_014,tr,restoran saatleri sorusu,restoran ne zaman açık;akşam yemeği saati,Otel restoranı akşam kaçta kapanıyor?
+INT_014,en,restaurant hours request,when restaurant opens;dinner hours,What time does the hotel restaurant close tonight?
+INT_014,de,Anfrage zu Restaurantöffnungszeiten,wann das Restaurant öffnet;Essenszeiten,Wann schließt das Hotelrestaurant heute Abend?
+INT_014,ru,вопрос о часах работы ресторана,когда открыт ресторан;время ужина,Во сколько сегодня закрывается ресторан отеля?
+INT_015,tr,tesis rezervasyon talebi,aktivite ayırtma;spa randevusu,Spa için bir saat ayırtmak istiyorum.
+INT_015,en,facility reservation request,book an activity;spa appointment,I would like to reserve a time at the spa.
+INT_015,de,Reservierung einer Hoteleinrichtung,Aktivität buchen;Spa-Termin,Ich möchte einen Termin im Spa reservieren.
+INT_015,ru,запрос бронирования услуги отеля,записаться на процедуру;забронировать занятие,Я хотел бы записаться на процедуру в спа.
+INT_016,tr,hizmet şikayeti,şikayet kaydı;memnuniyetsizlik,Aldığım hizmetle ilgili şikayetimi iletmek istiyorum.
+INT_016,en,service complaint,file a complaint;service dissatisfaction,I would like to report a problem with the service.
+INT_016,de,Beschwerde über den Service,Beschwerde einreichen;unzufrieden mit dem Service,Ich möchte mich über den Service beschweren.
+INT_016,ru,жалоба на обслуживание,оставить жалобу;недовольство сервисом,Я хочу пожаловаться на обслуживание.
+INT_017,tr,fatura talebi,konaklama faturası;ödeme belgesi,Konaklamam için fatura alabilir miyim?
+INT_017,en,invoice request,stay invoice;billing document,Could I get an invoice for my stay?
+INT_017,de,Anfrage nach einer Rechnung,Rechnung für den Aufenthalt;Zahlungsbeleg,Kann ich eine Rechnung für meinen Aufenthalt erhalten?
+INT_017,ru,запрос счёта,счёт за проживание;платёжный документ,Можно получить счёт за проживание?
+INT_018,tr,kayıp eşya bildirimi,eşyamı kaybettim;kayıp eşya bürosu,"Otel içinde bir eşyamı kaybettim, nasıl bildirebilirim?"
+INT_018,en,lost item report,lost property;I lost something,I seem to have lost an item somewhere in the hotel.
+INT_018,de,Meldung eines verlorenen Gegenstands,Fundbüro;etwas verloren,Ich habe vermutlich einen Gegenstand im Hotel verloren.
+INT_018,ru,сообщение о потерянной вещи,бюро находок;потерял вещь,"Кажется, я потерял вещь в отеле."
+INT_019,tr,uyandırma servisi talebi,uyandırma araması;telefonla uyandırma,Sabah saat yedide uyandırma araması rica edebilir miyim?
+INT_019,en,wake-up call request,morning call;wake me up,Could I request a wake-up call at seven tomorrow?
+INT_019,de,Anfrage nach einem Weckruf,Weckanruf;telefonisch wecken,Könnte ich morgen um sieben einen Weckruf bekommen?
+INT_019,ru,запрос звонка-будильника,разбудить по телефону;утренний звонок,Можно заказать звонок-будильник на семь утра?
+INT_020,tr,bagaj muhafaza talebi,valiz bırakma;bagaj odası,Çıkıştan sonra valizlerimi bir süre bırakabilir miyim?
+INT_020,en,luggage storage request,store bags;baggage room,Can I leave my luggage here for a few hours after checkout?
+INT_020,de,Anfrage zur Gepäckaufbewahrung,Gepäck abstellen;Gepäckraum,Kann ich mein Gepäck nach dem Auschecken noch einige Stunden hier lassen?
+INT_020,ru,запрос хранения багажа,оставить чемоданы;камера хранения,Можно оставить багаж на несколько часов после выезда?
+INT_003,de,Anfrage zu Öffnungszeiten einer Einrichtung,Öffnungszeiten des Pools;wann ist der Pool geöffnet,Wann öffnet der Pool?
+INT_003,ru,вопрос о часах работы объекта,часы работы бассейна;когда открыт бассейн,Во сколько открывается бассейн?
+INT_004,tr,geç çıkış talebi,geç check-out;odayı geç boşaltma,Odayı biraz daha geç boşaltabilir miyim?
+INT_004,en,late checkout request,late checkout;leave the room later,Could I check out a little later?
+INT_004,de,Anfrage für einen späteren Check-out,später auschecken;später abreisen,Könnte ich etwas später auschecken?
+INT_004,ru,запрос позднего выезда,поздний выезд;выехать позже,Можно выехать немного позже?

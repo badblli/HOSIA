@@ -1,0 +1,62 @@
+{
+  "extra_towel_request": {
+    "definition": "The guest asks the hotel to deliver one or more additional towels.",
+    "department": "housekeeping",
+    "action": "create_service_request",
+    "information_dependency": "domain"
+  },
+  "air_conditioning_issue": {
+    "definition": "The guest reports that the room air conditioning is not functioning correctly.",
+    "department": "technical_service",
+    "action": "create_service_request",
+    "information_dependency": "domain"
+  },
+  "facility_opening_hours_request": {
+    "definition": "The guest asks when a hotel facility is open.",
+    "department": "front_office",
+    "action": "retrieve_hotel_knowledge",
+    "information_dependency": "hotel_specific"
+  },
+  "late_checkout_request": {
+    "definition": "The guest asks to leave the accommodation after the standard checkout time.",
+    "department": "front_office",
+    "action": "retrieve_hotel_knowledge",
+    "information_dependency": "hotel_specific"
+  },
+  "hotel_information_request": {
+    "definition": "The guest asks a general question about hotel services or policies without requesting an operational change.",
+    "department": "front_office",
+    "action": "retrieve_hotel_knowledge",
+    "information_dependency": "hotel_specific"
+  },
+  "booking_create": {
+    "definition": "The guest asks to create a new booking.",
+    "department": "reservations",
+    "action": "create_booking",
+    "information_dependency": "hotel_specific"
+  },
+  "booking_modify": {
+    "definition": "The guest asks to change an existing booking.",
+    "department": "reservations",
+    "action": "modify_booking",
+    "information_dependency": "guest_specific"
+  },
+  "booking_cancel": {
+    "definition": "The guest asks to cancel an existing booking.",
+    "department": "reservations",
+    "action": "cancel_booking",
+    "information_dependency": "guest_specific"
+  },
+  "transfer_request": {
+    "definition": "The guest asks for a taxi, shuttle, or airport or station transfer.",
+    "department": "concierge",
+    "action": "create_transfer_request",
+    "information_dependency": "hotel_specific"
+  },
+  "room_cleaning_request": {
+    "definition": "The guest asks for room cleaning or housekeeping service.",
+    "department": "housekeeping",
+    "action": "create_cleaning_request",
+    "information_dependency": "domain"
+  }
+}

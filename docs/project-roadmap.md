@@ -2,6 +2,14 @@
 
 > Amaç: Turizm / hospitality alanına özel, çok dilli kullanıcı mesajlarını anlayabilen; intent, entity, department, action ve bilgi ihtiyacını yapılandırılmış biçimde çıkarabilen; otel-özel bilgileri model ağırlıklarına gömmek yerine RAG / API / PMS / CRM gibi runtime kaynaklardan alan domain-adapted bir AI model geliştirmek.
 
+## Güncel durum — 25 Eylül 2026
+
+- Repo içi ontology seed'i 40 concept, 40 relation ve 80 TR/EN/DE/RU lexical mapping içeriyor; 100–150 concept hedefi tamamlanmış değil.
+- EVREN destekli sentetik çalışma taslağı 10 intent × 25 senaryo × 4 dil = 1.000 ana kayıt ve 80 ayrı hard-negative kayıt içeriyor. Dosyalar yerel `data/generated/` altında üretilir ve Git'e dahil edilmez; HF deposunda yayınlıdır.
+- Train/validation/test split'i senaryo gruplarını koruyor. Dataset insan tarafından incelenmedi ve eğitim/benchmark kullanımı için onaylanmadı.
+- Kalite harness'i: `pytest`, ontology CSV validator'ı ve yerel JSONL dataset validator'ı. Kurulum ve komutlar: [quality harness](quality-harness.md).
+- Aşağıdaki fazlar başlangıç vizyonu ve uzun vadeli backlog'dur; yukarıdaki durum, mevcut repo ve üretim ilerlemesinin güncel kaydıdır.
+
 ---
 
 ## 1. Projenin ana fikri
@@ -1501,9 +1509,11 @@ multilingual-hospitality-ai/
 ├── ontology/
 │   ├── concepts.csv
 │   ├── relations.csv
-│   ├── intents.csv
 │   ├── lexical-layer.csv
-│   └── hospitality.owl
+│   └── (OWL export planned)
+│
+├── data/config/
+│   └── hosia_v0.1_intents.json
 │
 ├── data/
 │   ├── raw/
@@ -1688,19 +1698,19 @@ ama conceptual layer dil bağımsız.
 
 ---
 
-# 39. İlk somut deliverable
+# 39. İlk somut deliverable — güncel durum
 
-Şu anda model seçmekten önce yapılması gereken:
+İlk ontology seed dosyaları ve sentetik intent taslağı artık mevcut. Bunlar henüz hedeflenen 100–150 concept kapsamı veya insan onaylı dataset değildir. Model seçimi/eğitiminden önce sıradaki gerekli işler:
 
-> **Hospitality Ontology v0.1 spreadsheet**
+> **Ontology kapsamını gözden geçir + mevcut dataset taslağını insan incelemesine hazırla.**
 
 Başlangıç dosyaları:
 
 ```text
 ontology/concepts.csv
 ontology/relations.csv
-ontology/intents.csv
 ontology/lexical-layer.csv
+data/config/hosia_v0.1_intents.json
 ```
 
 İlk hedef:
@@ -1742,9 +1752,9 @@ surface_forms
 
 ---
 
-# 40. İlk teknik milestone
+# 40. Teknik milestone — güncel durum
 
-Ontology v0.1 çıktıktan sonra:
+Ontology CSV'leri ve temel validator mevcut. JSON/YAML export, OWL/RDF ve geniş corpus annotation sonraki işlerdir:
 
 ```text
 ontology CSV

@@ -9,3 +9,33 @@ ACT_003,request_clarification,Action,operational_action,Asks for the minimum mis
 DEP_001,housekeeping,Department,department,Department responsible for room cleanliness linen and amenities,false,false,low,draft,HOSIA seed
 DEP_002,technical_service,Department,department,Department responsible for equipment and facility faults,false,false,low,draft,HOSIA seed
 DEP_003,front_office,Department,department,Department responsible for guest stay and reservation operations,false,false,low,draft,HOSIA seed
+DEP_004,reservations,Department,department,Department responsible for booking creation changes and cancellations,false,false,low,draft,HOSIA synthetic-intent scope v0.1
+DEP_005,concierge,Department,department,Department responsible for local assistance and transportation arrangements,false,false,low,draft,HOSIA synthetic-intent scope v0.1
+DEP_006,food_beverage,Department,department,Department responsible for restaurants and food and beverage service,false,false,low,draft,HOSIA synthetic-intent scope v0.1
+DEP_007,guest_relations,Department,department,Department responsible for service complaints and guest follow-up,false,false,low,draft,HOSIA synthetic-intent scope v0.1
+DEP_008,accounting,Department,department,Department responsible for invoices and payment documents,false,false,low,draft,HOSIA synthetic-intent scope v0.1
+ACT_004,create_booking,Action,operational_action,Creates a new booking request,false,false,low,draft,HOSIA synthetic-intent scope v0.1
+ACT_005,modify_booking,Action,operational_action,Changes an existing booking after guest-context verification,false,false,low,draft,HOSIA synthetic-intent scope v0.1
+ACT_006,cancel_booking,Action,operational_action,Cancels an existing booking after guest-context verification,false,false,low,draft,HOSIA synthetic-intent scope v0.1
+ACT_007,create_transfer_request,Action,operational_action,Creates a transportation or transfer request,false,false,low,draft,HOSIA synthetic-intent scope v0.1
+ACT_008,create_cleaning_request,Action,operational_action,Creates a room cleaning request,false,false,low,draft,HOSIA synthetic-intent scope v0.1
+ACT_009,retrieve_restaurant_information,Action,operational_action,Retrieves current hotel restaurant details,false,false,low,draft,HOSIA synthetic-intent scope v0.1
+ACT_010,create_guest_case,Action,operational_action,Creates a guest-relations case for a complaint,false,false,low,draft,HOSIA synthetic-intent scope v0.1
+ACT_011,request_invoice,Action,operational_action,Requests an invoice from accounting,false,false,low,draft,HOSIA synthetic-intent scope v0.1
+ACT_012,create_lost_found_case,Action,operational_action,Creates a lost-and-found case without including identity data in training,false,false,low,draft,HOSIA synthetic-intent scope v0.1
+INT_005,hotel_information_request,Intent,information.hotel,Guest asks a general question about hotel services or policies without requesting an operational change,true,false,low,draft,HOSIA synthetic-intent scope v0.1
+INT_006,booking_create,Intent,reservation,Guest asks to create a new booking,true,false,medium,draft,HOSIA synthetic-intent scope v0.1
+INT_007,booking_modify,Intent,reservation.modification,Guest asks to change an existing booking,true,true,medium,draft,HOSIA synthetic-intent scope v0.1
+INT_008,booking_cancel,Intent,reservation.modification,Guest asks to cancel an existing booking,true,true,medium,draft,HOSIA synthetic-intent scope v0.1
+INT_009,transfer_request,Intent,service.transportation,Guest asks for a taxi shuttle or airport or station transfer,true,false,low,draft,HOSIA synthetic-intent scope v0.1
+INT_010,room_cleaning_request,Intent,service.housekeeping,Guest asks for room cleaning or housekeeping service,false,false,low,draft,HOSIA synthetic-intent scope v0.1
+INT_011,linen_request,Intent,service.housekeeping,Guest asks to change or receive bed linen,false,false,low,draft,HOSIA synthetic-intent scope v0.1
+INT_012,wifi_issue,Intent,technical.issue,Guest reports that hotel Wi-Fi is unavailable or malfunctioning,false,false,low,draft,HOSIA synthetic-intent scope v0.1
+INT_013,plumbing_issue,Intent,technical.issue,Guest reports a leak blockage or other plumbing malfunction,false,false,low,draft,HOSIA synthetic-intent scope v0.1
+INT_014,restaurant_hours_request,Intent,information.facility,Guest asks about a hotel restaurant schedule,true,false,low,draft,HOSIA synthetic-intent scope v0.1
+INT_015,facility_reservation_request,Intent,service.facility,Guest asks to reserve a hotel facility or activity,true,false,low,draft,HOSIA synthetic-intent scope v0.1
+INT_016,service_complaint,Intent,complaint,Guest asks to report dissatisfaction with hotel service,false,false,medium,draft,HOSIA synthetic-intent scope v0.1
+INT_017,invoice_request,Intent,finance.document,Guest asks for an invoice or billing document,true,true,high,draft,HOSIA synthetic-intent scope v0.1
+INT_018,lost_found_report,Intent,guest_support,Guest reports a lost item or asks about a found item,true,false,medium,draft,HOSIA synthetic-intent scope v0.1
+INT_019,wake_up_call_request,Intent,service.front_office,Guest asks the hotel to arrange a wake-up call,false,false,low,draft,HOSIA synthetic-intent scope v0.1
+INT_020,luggage_storage_request,Intent,service.front_office,Guest asks to store luggage before check-in or after checkout,true,false,low,draft,HOSIA synthetic-intent scope v0.1

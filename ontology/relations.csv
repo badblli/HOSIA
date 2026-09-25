@@ -7,3 +7,35 @@ INT_003,handled_by,DEP_003,HOSIA seed
 INT_003,triggers_action,ACT_002,HOSIA seed
 INT_004,handled_by,DEP_003,HOSIA seed
 INT_004,triggers_action,ACT_002,HOSIA seed
+INT_005,handled_by,DEP_003,HOSIA synthetic-intent scope v0.1
+INT_005,triggers_action,ACT_002,HOSIA synthetic-intent scope v0.1
+INT_006,handled_by,DEP_004,HOSIA synthetic-intent scope v0.1
+INT_006,triggers_action,ACT_004,HOSIA synthetic-intent scope v0.1
+INT_007,handled_by,DEP_004,HOSIA synthetic-intent scope v0.1
+INT_007,triggers_action,ACT_005,HOSIA synthetic-intent scope v0.1
+INT_008,handled_by,DEP_004,HOSIA synthetic-intent scope v0.1
+INT_008,triggers_action,ACT_006,HOSIA synthetic-intent scope v0.1
+INT_009,handled_by,DEP_005,HOSIA synthetic-intent scope v0.1
+INT_009,triggers_action,ACT_007,HOSIA synthetic-intent scope v0.1
+INT_010,handled_by,DEP_001,HOSIA synthetic-intent scope v0.1
+INT_010,triggers_action,ACT_008,HOSIA synthetic-intent scope v0.1
+INT_011,handled_by,DEP_001,HOSIA synthetic-intent scope v0.1
+INT_011,triggers_action,ACT_001,HOSIA synthetic-intent scope v0.1
+INT_012,handled_by,DEP_002,HOSIA synthetic-intent scope v0.1
+INT_012,triggers_action,ACT_001,HOSIA synthetic-intent scope v0.1
+INT_013,handled_by,DEP_002,HOSIA synthetic-intent scope v0.1
+INT_013,triggers_action,ACT_001,HOSIA synthetic-intent scope v0.1
+INT_014,handled_by,DEP_006,HOSIA synthetic-intent scope v0.1
+INT_014,triggers_action,ACT_009,HOSIA synthetic-intent scope v0.1
+INT_015,handled_by,DEP_003,HOSIA synthetic-intent scope v0.1
+INT_015,triggers_action,ACT_001,HOSIA synthetic-intent scope v0.1
+INT_016,handled_by,DEP_007,HOSIA synthetic-intent scope v0.1
+INT_016,triggers_action,ACT_010,HOSIA synthetic-intent scope v0.1
+INT_017,handled_by,DEP_008,HOSIA synthetic-intent scope v0.1
+INT_017,triggers_action,ACT_011,HOSIA synthetic-intent scope v0.1
+INT_018,handled_by,DEP_003,HOSIA synthetic-intent scope v0.1
+INT_018,triggers_action,ACT_012,HOSIA synthetic-intent scope v0.1
+INT_019,handled_by,DEP_003,HOSIA synthetic-intent scope v0.1
+INT_019,triggers_action,ACT_001,HOSIA synthetic-intent scope v0.1
+INT_020,handled_by,DEP_003,HOSIA synthetic-intent scope v0.1
+INT_020,triggers_action,ACT_001,HOSIA synthetic-intent scope v0.1
